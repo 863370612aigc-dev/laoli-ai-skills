@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "status": "unreviewed",
+  "reference_pixel_sha256": "",
+  "geometry_revision": "",
+  "faces": {
+    "F": {
+      "visibility": null,
+      "evidence": "",
+      "unknown_handling": ""
+    },
+    "L": {
+      "visibility": null,
+      "evidence": "",
+      "unknown_handling": ""
+    },
+    "R": {
+      "visibility": null,
+      "evidence": "",
+      "unknown_handling": ""
+    }
+  },
+  "landmarks": [],
+  "camera_plan": {
+    "01_white_front": {
+      "visible_planes": [
+        "F"
+      ]
+    },
+    "02_white_left": {
+      "visible_planes": [
+        "F",
+        "L"
+      ]
+    },
+    "03_white_right": {
+      "visible_planes": [
+        "F",
+        "R"
+      ]
+    }
+  },
+  "_instructions": "必须实际分析本次原图。机位计划不是观察结果；不可见面明确推定。默认空白与unreviewed不能通过。",
+  "white_layout_plan_sha256": "",
+  "repetitive_patterns": {
+    "status": "unreviewed",
+    "present": null,
+    "regions": [],
+    "observations": ""
+  },
+  "paired_camera_plan": {
+    "01_04": {
+      "status": "planned_not_observed",
+      "same_side": null,
+      "white_azimuth_intent": null,
+      "outdoor_azimuth_intent": null,
+      "capture_distance_or_framing_change": "",
+      "site_foreground_plan": ""
+    },
+    "02_05": {
+      "status": "planned_not_observed",
+      "same_side": null,
+      "white_azimuth_intent": null,
+      "outdoor_azimuth_intent": null,
+      "capture_distance_or_framing_change": "",
+      "site_foreground_plan": ""
+    },
+    "03_06": {
+      "status": "planned_not_observed",
+      "same_side": null,
+      "white_azimuth_intent": null,
+      "outdoor_azimuth_intent": null,
+      "capture_distance_or_framing_change": "",
+      "site_foreground_plan": ""
+    }
+  },
+  "anchor_selection": {
+    "first_output_id": null,
+    "reason": "",
+    "uncertain_faces": []
+  },
+  "art_direction": {
+    "palette_and_material_notes": "",
+    "brand_transcription": {},
+    "environment_and_foreground_notes": "",
+    "aesthetic_risk_focus": []
+  }
+}

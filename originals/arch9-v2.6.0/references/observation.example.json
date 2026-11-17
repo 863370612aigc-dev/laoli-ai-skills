@@ -1,0 +1,31 @@
+{
+  "candidate_pixel_sha256": "",
+  "observed_kind": "unknown",
+  "observed_layout": "unknown",
+  "observed_view": "unknown",
+  "verdict": "unreviewed",
+  "evidence": "",
+  "checks": {
+    "identity": "unreviewed",
+    "geometry": "unreviewed",
+    "viewpoint": "unreviewed",
+    "materials": "unreviewed",
+    "lighting": "unreviewed",
+    "text": "unreviewed",
+    "scale": "unreviewed",
+    "realism": "unreviewed",
+    "composition": "unreviewed"
+  },
+  "view_evidence": {
+    "landmark_ids": [],
+    "visible_planes": [],
+    "occlusion_and_plane_observation": ""
+  },
+  "subject_box": null,
+  "complete_subject_reviewed": null,
+  "emissive_lights_visible": null,
+  "operating_equipment_present": null,
+  "frame_erected": null,
+  "truck_and_materials_present": null,
+  "farther_than_day_verified": null
+}

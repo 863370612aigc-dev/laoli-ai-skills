@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "slug": "demo-night-train",
+  "title": "夜班列车",
+  "state": "SCENES_LOCKED",
+  "brief": {
+    "approved": true,
+    "premise": "一名检修员在末班列车停运前找回遗失的录音机。",
+    "genre": "现实主义悬疑短片",
+    "targetDurationSeconds": 30,
+    "audience": "成年普通观众",
+    "aspectRatio": "16:9",
+    "narrativeTone": "克制、紧张、温暖收束",
+    "visualRules": [
+      "低饱和冷色为主",
+      "单一暖色来自车厢灯"
+    ],
+    "soundRules": [
+      "持续轨道低频",
+      "对白近而干净"
+    ],
+    "commercial": false
+  },
+  "libtv": {
+    "projectUuid": null,
+    "groupNodeKey": null,
+    "nodes": {},
+    "lastSyncedRowsHash": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "image_generation": {
+    "status": "unverified",
+    "evidence": ""
+  },
+  "reference_binding": {
+    "status": "unverified",
+    "evidence": ""
+  },
+  "single_job_scoping": {
+    "status": "unverified",
+    "evidence": ""
+  },
+  "image_readback": {
+    "status": "unverified",
+    "evidence": ""
+  },
+  "python_postprocess": {
+    "status": "unverified",
+    "evidence": ""
+  },
+  "request_contract": null,
+  "scoping_probe_evidence": "",
+  "_instructions": "逐项依据当前真实工具确认；离线回放不能把这些字段改成虚假的verified。"
+}

@@ -1,0 +1,4 @@
+Command: python -m unittest discover -s tests -v
+Actual result: Ran 74 tests; OK
+Scope: numeric layout and record-validation logic using synthetic fixtures.
+No image model was invoked; no semantic geometry, lighting or perforation quality guarantee.

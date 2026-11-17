@@ -1,0 +1,16 @@
+[
+  {
+    "sceneId": "S01",
+    "locationAssetId": "loc-platform-night",
+    "timeWeather": "深夜，地下站台，无外部天气可见",
+    "landmarks": ["画面右侧银色列车", "画面左后方蓝色站牌", "站台边缘黄色警戒线"],
+    "screenDirection": "林岚从画面左侧向右前方移动；列车始终位于画面右侧",
+    "subjectDistances": ["林岚距录音机约 1 米", "林岚距黄色警戒线约 0.6 米", "列车距警戒线约 1.2 米"],
+    "axisRule": "角色沿站台纵轴移动；镜头保持在轨道一侧，不跨越角色与列车之间的运动轴",
+    "cameraZone": "黄色警戒线左侧 1.5 米内的站台安全区",
+    "keyLight": "来自画面右侧车窗的暖黄条状侧光",
+    "palette": "低饱和蓝灰、银色、单一暖黄",
+    "continuityBaseline": "列车静止、车门关闭、站台无人；林岚左肩挂手电；录音机起始位于黄色警戒线内侧地面",
+    "locked": true
+  }
+]

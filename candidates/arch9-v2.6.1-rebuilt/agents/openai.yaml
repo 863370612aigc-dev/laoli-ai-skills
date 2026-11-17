@@ -1,0 +1,8 @@
+interface:
+  display_name: "朋友圈9图skill"
+  short_description: "九张独立16:9建筑图：前左右对齐、真实场景、多角度施工"
+  icon_small: "./assets/preview.png"
+  icon_large: "./assets/preview.png"
+  default_prompt: "使用本次建筑图执行朋友圈9图skill。先读取controller-bridge并确认真实工具能力；运行workflow_controller逐项领取、接收、审阅，不把九图清单发给一次生图。白底真实排版后复查；施工/细节子图核验后本地合成。保留已通过项；重复格式/类别错误停止当前路线，不凑九张。规则和程序检查不等于已实际生图验收。"
+policy:
+  allow_implicit_invocation: true

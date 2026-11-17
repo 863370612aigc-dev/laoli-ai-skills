@@ -1,0 +1,25 @@
+{
+  "recordedAt": "2026-09-14T07:38:59.9232725Z",
+  "cliVersion": "1.1.3",
+  "source": "Official installed LibTV CLI model read-only queries",
+  "scope": "Model schema and local node/placeholder documentation only; no price, account permission, node readback or generation verification",
+  "models": [
+    {
+      "modelKey": "lib-image-2.5-s",
+      "command": "libtv model lib-image-2.5-s",
+      "sha256": "a8b91229d309bcbfbcadb35ca4e701d462fa26f6a52f4cea1a1d3f65c8f0ea28"
+    },
+    {
+      "modelKey": "star-video2",
+      "command": "libtv model star-video2",
+      "sha256": "3882be9258e3bbd79c06566cb11e5a35bda4e692ad58b2adff393974dd5b856f"
+    }
+  ],
+  "documentation": [
+    "libtv-cli/commands/node.md",
+    "libtv-cli/node-types/image.md",
+    "libtv-cli/node-types/video.md",
+    "libtv-cli/model-schema/schema.md"
+  ],
+  "execution": "prepare-only; supplied snapshots are not a live contract guarantee"
+}

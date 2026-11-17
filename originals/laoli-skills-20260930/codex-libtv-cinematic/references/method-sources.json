@@ -1,0 +1,69 @@
+{
+  "checkedOn": "2026-09-14",
+  "scope": "用户指定的制作 Brief 加三份 Skill；不是四个 GitHub 仓库",
+  "userProvidedCollection": {
+    "url": "https://q52zkkpo8s.feishu.cn/wiki/OHwhw4DRAimkUBkeM98clN8Vnxh",
+    "title": "Higgsfield开源作品skill",
+    "displayedModifiedAt": "8月22日 10:28",
+    "accessEvidence": "Chrome 飞书页面及嵌入 Markdown 预览，只读",
+    "rawAttachmentHashes": null,
+    "authority": "用户指定整理版；不能仅凭整理页证明每个附件与官方原件逐字一致",
+    "items": [
+      {
+        "id": "hell-grind-brief",
+        "title": "01_HELL_GRIND_PROJECT_BRIEF_完整中文翻译.md",
+        "version": null,
+        "read": "中文正文",
+        "role": "完整制作流程"
+      },
+      {
+        "id": "cinedance",
+        "title": "CINEDANCE HIGGSFIELD SKILL.md",
+        "version": "V4",
+        "read": "原文及中文翻译",
+        "role": "视频导演及提示词审校"
+      },
+      {
+        "id": "acting",
+        "title": "ACTING SKILL.md",
+        "version": null,
+        "read": "原文",
+        "role": "行为表演与声音身份"
+      },
+      {
+        "id": "lira",
+        "title": "LIRA SKILL.md",
+        "version": null,
+        "read": "原文",
+        "role": "图像任务与修改策略"
+      }
+    ],
+    "linkedOriginal": null,
+    "originalAccess": "分享包已移除旧示例项目链接；保留方法资料来源记录。"
+  },
+  "separateProviderSource": {
+    "repository": "https://github.com/higgsfield-ai/skills",
+    "commit": "d071406147a37b835bed09543d85ab3e9bd85c7d",
+    "version": "0.12.0",
+    "notOneOfTheFour": true,
+    "files": [
+      {
+        "path": "VERSION",
+        "sha256": "8a932413d42f95082f8323447652379a4885e328329efca3a67ec9c793c09940"
+      },
+      {
+        "path": "higgsfield-generate/references/prompt-engineering.md",
+        "sha256": "26e4d828d985ae21a450c5eb5f824ec2db70a2a2aa4feef8fc135f784cc41c44"
+      },
+      {
+        "path": "higgsfield-generate/references/workflows.md",
+        "sha256": "d26e0d6d5379ccbc646182bd37b078e21ad027e3fa862e1c491421003d61e76e"
+      },
+      {
+        "path": "higgsfield-generate/references/media-inputs.md",
+        "sha256": "c4ab96356e6805a8c0813dfe3c71a2681c7dc7f61c0c28bc06168ce5fb37ca94"
+      }
+    ],
+    "execution": "prepare-only；未安装、登录或实际生成"
+  }
+}

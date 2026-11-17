@@ -1,0 +1,143 @@
+{
+  "mode": "offline_replay",
+  "new_model_calls": 0,
+  "automatic_semantic_recognition": false,
+  "human_or_assistant_visual_classification_required": true,
+  "cases": [
+    {
+      "file": "/mnt/data/a_clean_architectural_presentation_collage_with_9.png",
+      "asset_sha256": "f6912a2bf4ba0489b632713b1d30610415e8f4c3a0155d7240425980928fdcaa",
+      "manual_observation": "实际观察为整张3×3总展板：包含白底、户外、夜景、施工子格和细节子格；不是当前所需的单张白底正面。",
+      "result": {
+        "status": "pending",
+        "run_halted": false
+      }
+    },
+    {
+      "file": "/mnt/data/a_collage_of_9_images_3x3_showing_a_modern_minim.png",
+      "asset_sha256": "f433b3fd108d5eed1ee5477a2cc5125a288c8ec6d7dfad015827f8188725f8bc",
+      "manual_observation": "实际观察为整张3×3总展板：包含白底、户外、夜景、施工子格和细节子格；不是当前所需的单张白底正面。",
+      "result": {
+        "status": "blocked",
+        "run_halted": true
+      }
+    }
+  ],
+  "third_attempt_blocked": "Run halted: {'reason': 'Repeated scope/category/reference failure. Do not keep calling the same route.', 'at': '2026-11-04T00:40:01.305695+00:00', 'code': 'overall_collage'}",
+  "final_status": {
+    "run_id": "f4c258a1f1db41deac51207322cd57ab",
+    "accepted_final_count": 0,
+    "expected_final_count": 9,
+    "missing_final_ids": [
+      "01_white_front",
+      "02_white_left",
+      "03_white_right",
+      "04_outdoor_front",
+      "05_outdoor_left",
+      "06_outdoor_right",
+      "07_night",
+      "08_construction_grid",
+      "09_detail_grid"
+    ],
+    "active": null,
+    "halt": {
+      "reason": "Repeated scope/category/reference failure. Do not keep calling the same route.",
+      "at": "2026-11-04T00:40:01.305695+00:00",
+      "code": "overall_collage"
+    },
+    "job_states": {
+      "01_white_front": {
+        "status": "blocked",
+        "attempts": 2
+      },
+      "02_white_left": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "03_white_right": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "04_outdoor_front": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "05_outdoor_left": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "06_outdoor_right": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "07_night": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "08a": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "08b": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "08c": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "08d": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09a": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09b": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09c": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09d": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09e": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09f": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09g": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09h": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09i": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "08_construction_grid": {
+        "status": "pending",
+        "attempts": 0
+      },
+      "09_detail_grid": {
+        "status": "pending",
+        "attempts": 0
+      }
+    },
+    "evaluation_only": true,
+    "semantic_auto_verification": false,
+    "released": false
+  },
+  "limitation": "真实历史像素+本轮实际视觉标注的流程回放；不是新生图测试，也不是自动识别拼图的准确率。"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 2.5 提示词编写器"
+  short_description: "将脚本与多模态素材整理为可执行、可检验的 Seedance 2.5 提示词"
+  default_prompt: "使用 $seedance-2-5-prompt-writer 将我的脚本、分镜或素材清单整理成 Seedance 2.5 提示词，并给出参数和验收重点。"

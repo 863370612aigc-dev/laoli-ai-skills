@@ -1,0 +1,41 @@
+[
+  {
+    "assetId": "char-lin-base",
+    "kind": "character",
+    "name": "林岚",
+    "descriptor": "三十多岁的东亚女性检修员，短黑发，深蓝工装，银色检修手电挂在左肩。",
+    "state": "base",
+    "referenceRoles": ["identity", "wardrobe"],
+    "rightsStatus": "owned",
+    "locked": true,
+    "referenceImageUrl": "",
+    "libtvNodeKey": null,
+    "providerBindings": {}
+  },
+  {
+    "assetId": "loc-platform-night",
+    "kind": "location",
+    "name": "末班站台",
+    "descriptor": "狭长地下站台，灰色防滑地砖，右侧停着银色列车，暖黄车厢灯从车窗溢出。",
+    "state": "night",
+    "referenceRoles": ["space", "material", "lighting"],
+    "rightsStatus": "owned",
+    "locked": true,
+    "referenceImageUrl": "",
+    "libtvNodeKey": null,
+    "providerBindings": {}
+  },
+  {
+    "assetId": "prop-recorder-intact",
+    "kind": "prop",
+    "name": "旧录音机",
+    "descriptor": "无品牌黑色袖珍录音机，磨砂塑料外壳，右上角有一道浅划痕。",
+    "state": "intact",
+    "referenceRoles": ["shape", "material", "state"],
+    "rightsStatus": "owned",
+    "locked": true,
+    "referenceImageUrl": "",
+    "libtvNodeKey": null,
+    "providerBindings": {}
+  }
+]

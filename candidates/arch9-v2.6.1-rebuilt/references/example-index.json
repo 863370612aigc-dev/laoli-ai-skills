@@ -1,0 +1,83 @@
+[
+  {
+    "file": "assets/examples/01_white_front.jpg",
+    "source": "山野咖啡白底建筑立面渲染.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/02_white_left.jpg",
+    "source": "山野咖啡绿色集装箱咖啡亭.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/03_white_right.jpg",
+    "source": "白底精品咖啡馆建筑展示.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/04_outdoor_front.jpg",
+    "source": "湖畔山野咖啡馆正立面.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/05_outdoor_left.jpg",
+    "source": "湖畔山野咖啡亭_ಎಸ.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/06_outdoor_right.jpg",
+    "source": "47602dfd-6270-448f-af96-26c87230fc05.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/07_night.jpg",
+    "source": "山野咖啡馆的午夜灯火.png",
+    "source_pixels": [
+      1659,
+      948
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/08_construction_grid.jpg",
+    "source": "a_wide_cinematic_infographic_collage_a_construct.png",
+    "source_pixels": [
+      1671,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  },
+  {
+    "file": "assets/examples/09_detail_grid.jpg",
+    "source": "山野咖啡湖畔建筑细节九宫格.png",
+    "source_pixels": [
+      1672,
+      941
+    ],
+    "purpose": "historical visual example, not a new output or an unconditional QA pass"
+  }
+]

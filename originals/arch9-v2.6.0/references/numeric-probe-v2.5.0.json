@@ -1,0 +1,26 @@
+{
+  "scope": "single_archival_white_image_numeric_layout_probe_only",
+  "source": "/mnt/data/茶里便利店与猫咪露台.png",
+  "complete_subject_box_review": "Visually estimated full retained silhouette: mascot, umbrella, rail, eave, planters, seat and base; box measured in supplied image coordinates.",
+  "box": [
+    65,
+    137,
+    1611,
+    815
+  ],
+  "output_size": [
+    1920,
+    1080
+  ],
+  "top_margin_px": 270.0,
+  "bottom_margin_px": 270.0,
+  "mapped_subject_height_px": 540.0,
+  "uniform_scale": 0.7964601769911505,
+  "interpolated_upscale": false,
+  "actual_white_band_scan_passed": true,
+  "receipt_errors": [],
+  "geometry_lights_materials_accepted": false,
+  "known_visual_failures_preserved": "Old image includes people and light-emitting fixtures. This probe does not fix them and is not a deliverable or a quality-approved reference.",
+  "source_pixel_sha256": "859d550a41f5d998623a3d530aa3a994f1ed26832d7163ffb69ad943f11656fb",
+  "output_pixel_sha256": "a5041d483407bcec51370fc66b079d5e6bfd8dabdb32a8fd049e6479b24b8219"
+}

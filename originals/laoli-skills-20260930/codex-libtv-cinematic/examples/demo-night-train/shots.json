@@ -1,0 +1,29 @@
+[
+  {
+    "shotId": "S01_SH001",
+    "sceneId": "S01",
+    "beat": "林岚发现并拾起遗失的录音机",
+    "durationSeconds": 4,
+    "assetRefs": ["char-lin-base", "loc-platform-night", "prop-recorder-intact"],
+    "characterAssetIds": ["char-lin-base"],
+    "firstFrame": "林岚位于画面左侧三分之一处，身体朝右前方；旧录音机在她前方约一米的黄色警戒线内侧；银色列车占据右侧背景。",
+    "blocking": "林岚迈半步后屈膝，右手伸向录音机；左肩手电保持可见；她与列车始终被警戒线分隔。",
+    "shotSize": "中景转近中景",
+    "optics": "约 47° 水平视角，透视自然，浅景深但录音机轮廓清晰",
+    "camera": "低位稳定器缓慢前推约 0.4 米，不横移、不摇摄、不越轴",
+    "actionTiming": ["0.0-1.2 秒：林岚注意到录音机并停步", "1.2-3.2 秒：她屈膝伸手拾起录音机", "3.2-4.0 秒：她看向录音机并低声说话"],
+    "physics": "工装布料和肩带受重力自然下垂；录音机保持刚性，拾起时不变形、不漂浮",
+    "lighting": "右侧车窗暖黄侧光勾勒脸部和手部，站台顶灯提供低饱和蓝灰环境光",
+    "performance": "克制的急切感；呼吸未稳；发现物品后目光短暂停留",
+    "audioEffects": "持续轨道低频、远处通风声、鞋底轻响、拾起塑料外壳的细小摩擦声",
+    "dialogue": [{ "speakerAssetId": "char-lin-base", "text": "找到了。", "delivery": "低声，呼吸未稳" }],
+    "continuity": "林岚短黑发、深蓝工装、左肩银色手电保持一致；录音机浅划痕位于右上角；列车门全程关闭",
+    "localConstraints": ["画面中准确一名角色", "右手准确五指", "录音机无品牌标识", "不出现额外行人"],
+    "primaryActions": ["拾起录音机"],
+    "referenceFrameImage": null,
+    "imageGenerationPrompt": "",
+    "videoMotionPrompt": "",
+    "version": 0,
+    "qaStatus": "draft"
+  }
+]

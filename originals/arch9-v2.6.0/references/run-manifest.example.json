@@ -1,0 +1,604 @@
+{
+  "schema_version": 2,
+  "mode": "generate_set",
+  "skill_id": "artifact-template-arch9",
+  "skill_version": "2.5.0",
+  "display_name": "朋友圈9图skill",
+  "reference_pixel_sha256": "",
+  "geometry_revision": "",
+  "_instructions": "只在实际查看当前图像后填写观察和状态；空白和unreviewed不可批量改为pass。脚本不理解图像。",
+  "images": [
+    {
+      "id": "01_white_front",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "white_margins": "unreviewed",
+        "lights_off_bright_inside": "unreviewed",
+        "clean_new_materials": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "front",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "02_white_left",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "white_margins": "unreviewed",
+        "lights_off_bright_inside": "unreviewed",
+        "clean_new_materials": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "left",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "03_white_right",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "white_margins": "unreviewed",
+        "lights_off_bright_inside": "unreviewed",
+        "clean_new_materials": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "right",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "04_outdoor_front",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "paired_structure": "unreviewed",
+        "site_foreground_logic": "unreviewed",
+        "dry_matte_ground": "unreviewed",
+        "natural_materials_vegetation": "unreviewed",
+        "people_scale_realism_motion": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed",
+        "clean_service_wear": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "front",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "05_outdoor_left",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "paired_structure": "unreviewed",
+        "site_foreground_logic": "unreviewed",
+        "dry_matte_ground": "unreviewed",
+        "natural_materials_vegetation": "unreviewed",
+        "people_scale_realism_motion": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed",
+        "clean_service_wear": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "left",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "06_outdoor_right",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "paired_structure": "unreviewed",
+        "site_foreground_logic": "unreviewed",
+        "dry_matte_ground": "unreviewed",
+        "natural_materials_vegetation": "unreviewed",
+        "people_scale_realism_motion": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed",
+        "clean_service_wear": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "right",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "07_night",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "paired_structure": "unreviewed",
+        "site_foreground_logic": "unreviewed",
+        "dry_matte_ground": "unreviewed",
+        "natural_materials_vegetation": "unreviewed",
+        "people_scale_realism_motion": "unreviewed",
+        "true_night_no_moon": "unreviewed",
+        "farther_than_day_front": "unreviewed",
+        "expanded_night_context": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed",
+        "clean_service_wear": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "front",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "08_construction_grid",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "four_distinct_stages": "unreviewed",
+        "multiple_camera_directions": "unreviewed",
+        "worker_truck_building_scale": "unreviewed",
+        "no_operating_equipment": "unreviewed",
+        "synthetic_not_real_record": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "grid_2x2",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    },
+    {
+      "id": "09_detail_grid",
+      "pixel_sha256": "",
+      "geometry_revision": "",
+      "observed_view": null,
+      "status": "unreviewed",
+      "checks": {
+        "identity_and_geometry": "unreviewed",
+        "coherent_projection": "unreviewed",
+        "layout_and_view": "unreviewed",
+        "brand_text": "unreviewed",
+        "nine_distinct_relevant_details": "unreviewed",
+        "details_match_parent_geometry": "unreviewed",
+        "repetitive_pattern_integrity": "unreviewed"
+      },
+      "observations": "",
+      "expected_view": "grid_3x3",
+      "view_evidence": {
+        "landmark_ids": [],
+        "occlusion_and_plane_observation": ""
+      }
+    }
+  ],
+  "pair_reviews": [
+    {
+      "ids": [
+        "01_white_front",
+        "04_outdoor_front"
+      ],
+      "status": "unreviewed",
+      "observations": "",
+      "paired_composition": {
+        "status": "unreviewed",
+        "same_physical_side": null,
+        "camera_or_framing_difference_observed": "",
+        "foreground_and_depth_observed": "",
+        "material_state_difference_observed": ""
+      },
+      "pixel_sha256_by_id": {
+        "01_white_front": "",
+        "04_outdoor_front": ""
+      },
+      "geometry_revision": ""
+    },
+    {
+      "ids": [
+        "02_white_left",
+        "05_outdoor_left"
+      ],
+      "status": "unreviewed",
+      "observations": "",
+      "paired_composition": {
+        "status": "unreviewed",
+        "same_physical_side": null,
+        "camera_or_framing_difference_observed": "",
+        "foreground_and_depth_observed": "",
+        "material_state_difference_observed": ""
+      },
+      "pixel_sha256_by_id": {
+        "02_white_left": "",
+        "05_outdoor_left": ""
+      },
+      "geometry_revision": ""
+    },
+    {
+      "ids": [
+        "03_white_right",
+        "06_outdoor_right"
+      ],
+      "status": "unreviewed",
+      "observations": "",
+      "paired_composition": {
+        "status": "unreviewed",
+        "same_physical_side": null,
+        "camera_or_framing_difference_observed": "",
+        "foreground_and_depth_observed": "",
+        "material_state_difference_observed": ""
+      },
+      "pixel_sha256_by_id": {
+        "03_white_right": "",
+        "06_outdoor_right": ""
+      },
+      "geometry_revision": ""
+    },
+    {
+      "ids": [
+        "01_white_front",
+        "07_night"
+      ],
+      "status": "unreviewed",
+      "observations": "",
+      "pixel_sha256_by_id": {
+        "01_white_front": "",
+        "07_night": ""
+      },
+      "geometry_revision": ""
+    },
+    {
+      "ids": [
+        "04_outdoor_front",
+        "07_night"
+      ],
+      "status": "unreviewed",
+      "observations": "",
+      "pixel_sha256_by_id": {
+        "04_outdoor_front": "",
+        "07_night": ""
+      },
+      "geometry_revision": "",
+      "framing_measurements": {
+        "status": "unreviewed",
+        "day_subject_box": null,
+        "night_subject_box": null,
+        "observations": "",
+        "outside_target_reason": ""
+      }
+    }
+  ],
+  "construction_panels": [
+    {
+      "id": "08a",
+      "observed_view": null,
+      "status": "unreviewed",
+      "scale_check": "unreviewed",
+      "projection_check": "unreviewed",
+      "operating_equipment_present": null,
+      "observations": "",
+      "frame_erected": null,
+      "materials_ready": null,
+      "workers_preparing": null,
+      "delivery_truck_present": null,
+      "expected_view": "site",
+      "parent_id": "08_construction_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": ""
+    },
+    {
+      "id": "08b",
+      "observed_view": null,
+      "status": "unreviewed",
+      "scale_check": "unreviewed",
+      "projection_check": "unreviewed",
+      "operating_equipment_present": null,
+      "observations": "",
+      "expected_view": "right",
+      "parent_id": "08_construction_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": ""
+    },
+    {
+      "id": "08c",
+      "observed_view": null,
+      "status": "unreviewed",
+      "scale_check": "unreviewed",
+      "projection_check": "unreviewed",
+      "operating_equipment_present": null,
+      "observations": "",
+      "expected_view": "left",
+      "parent_id": "08_construction_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": ""
+    },
+    {
+      "id": "08d",
+      "observed_view": null,
+      "status": "unreviewed",
+      "scale_check": "unreviewed",
+      "projection_check": "unreviewed",
+      "operating_equipment_present": null,
+      "observations": "",
+      "expected_view": "front",
+      "parent_id": "08_construction_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": ""
+    }
+  ],
+  "detail_panels": [
+    {
+      "id": "09a",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09b",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09c",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09d",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09e",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09f",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09g",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09h",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    },
+    {
+      "id": "09i",
+      "parent_id": "09_detail_grid",
+      "parent_pixel_sha256": "",
+      "geometry_revision": "",
+      "region_xyxy": null,
+      "region_pixel_sha256": "",
+      "source_file": "",
+      "source_pixel_sha256": "",
+      "landmark_ids": [],
+      "status": "unreviewed",
+      "observations": "",
+      "pattern_check": "unreviewed",
+      "detail_role": "",
+      "source_usage": {
+        "kind": null,
+        "source_region_xyxy": null,
+        "parent_constraint_observation": ""
+      }
+    }
+  ],
+  "release_profile_version": 1,
+  "source_analysis_sha256": "",
+  "approved_working_sources": [],
+  "open_issues": [],
+  "series_review": {
+    "status": "unreviewed",
+    "geometry_revision": "",
+    "pixel_sha256_by_id": {},
+    "encoded_sha256_by_id": {},
+    "checks": {
+      "design_identity_not_redesigned": "unreviewed",
+      "front_left_right_readability": "unreviewed",
+      "clean_white_vs_clean_used_scene": "unreviewed",
+      "scene_depth_and_site_continuity": "unreviewed",
+      "material_specific_reflections": "unreviewed",
+      "brand_text_and_mascot_continuity": "unreviewed",
+      "restraint_no_ai_surface_artifacts": "unreviewed",
+      "nine_frame_visual_rhythm": "unreviewed",
+      "small_screen_readability": "unreviewed",
+      "grid_typography_and_spacing": "unreviewed"
+    },
+    "full_set_observations": "",
+    "small_screen_observations": "",
+    "final_size_detail_observations": "",
+    "color_management_observations": ""
+  }
+}

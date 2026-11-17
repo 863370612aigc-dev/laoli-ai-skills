@@ -1,0 +1,67 @@
+{
+  "old_version": "2.3.0",
+  "new_version": "2.4.0",
+  "retained_skill_id": "artifact-template-arch9",
+  "preserved_asset_count": 11,
+  "changed_existing_files": [
+    "CHANGELOG.md",
+    "README_使用说明.md",
+    "SKILL.md",
+    "references/execution-contract.md",
+    "references/geometry-and-scale.md",
+    "references/presentation-control.md",
+    "references/quality-check.md",
+    "references/run-manifest.example.json",
+    "references/shot-briefs.md",
+    "references/source-analysis.example.json",
+    "references/strict-control.md",
+    "scripts/prepare_white_canvas.py",
+    "scripts/validate_delivery.py",
+    "scripts/validate_run.py",
+    "tests/test_hard_controls.py",
+    "tests/test_validation.py",
+    "一键调用.txt"
+  ],
+  "unchanged_existing_files": [
+    "agents/openai.yaml",
+    "artifact-template.json",
+    "assets/examples/01_white_front.jpg",
+    "assets/examples/02_white_left.jpg",
+    "assets/examples/03_white_right.jpg",
+    "assets/examples/04_outdoor_front.jpg",
+    "assets/examples/05_outdoor_left.jpg",
+    "assets/examples/06_outdoor_right.jpg",
+    "assets/examples/07_night.jpg",
+    "assets/examples/08_construction_grid.jpg",
+    "assets/examples/09_detail_grid.jpg",
+    "assets/preview.png",
+    "assets/reference.png",
+    "references/audit-2026-11-03.md",
+    "references/cafe-example-notes.md",
+    "references/example-index.json",
+    "references/execution-audit-v2.2.0.md",
+    "references/test-result-v2.3.0.txt",
+    "references/update-audit-v2.3.0.md",
+    "scripts/plan_white_layout.py",
+    "scripts/validate_outputs.py",
+    "tests/test_presentation_controls.py"
+  ],
+  "baseline_74_tests_passed": true,
+  "reproduced_adversarial_admissions": [
+    {
+      "probe": "changed_day_image_single_review_refreshed_but_pairs_unchanged",
+      "unexpected_accept": true,
+      "errors": []
+    },
+    {
+      "probe": "right_view_cites_nonexistent_landmark",
+      "unexpected_accept": true,
+      "errors": []
+    },
+    {
+      "probe": "nonfinite_translation_receipt",
+      "unexpected_accept": true,
+      "errors": []
+    }
+  ]
+}

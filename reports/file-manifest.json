@@ -1,0 +1,1122 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 42,
+    "sha256": "e6ac0713a289269820a62ee88c65a249cc1b9cd1a197b8a1f5ab208d0ecde79e"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1581,
+    "sha256": "c64f9667b97b2dcfda01cb16620cfbd3890a879bcb6a34070fc7a27bdc66688c"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/CHANGELOG.md",
+    "bytes": 8075,
+    "sha256": "9bb0ce19128248a4f0dfa605176521edc90cfdbc1fc605409f53eb57b61acbc9"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/README_使用说明.md",
+    "bytes": 2036,
+    "sha256": "013c34e0407627d89efb46bdee2416975d58808b4e459b265eb3040c89650df4"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/SKILL.md",
+    "bytes": 11173,
+    "sha256": "5166f9517bad6f0965186633ab0e37fa4868adc42f412d7a39285b9b8b7f4c8e"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/agents/openai.yaml",
+    "bytes": 695,
+    "sha256": "3b2fd195a0016a74ce149e14cebeefb9a74ad749711c05d999a1c791ec168cc8"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/artifact-template.json",
+    "bytes": 147,
+    "sha256": "668447b646d669e1613306c05362643cbcb359199439934811d06919d8679a0e"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/01_white_front.jpg",
+    "bytes": 192765,
+    "sha256": "bb3cc16c4e6d55b4b0c33bb4cef1660e7ae61d4d3f902ca10bf8653a8a90e5bc"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/02_white_left.jpg",
+    "bytes": 231577,
+    "sha256": "7795379d777525e4dcb063da60049841dfcfcb77e03f4ac373b82565a1a2bcb7"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/03_white_right.jpg",
+    "bytes": 170925,
+    "sha256": "a6ab16980929a0d953ea5ea5103d1c12ac0b789c265d8c2156548d91e32cda82"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/04_outdoor_front.jpg",
+    "bytes": 297798,
+    "sha256": "5f2a0a1847096fccafc2152b5ea9e972c8cb1007ca8085ba737aea2607b43717"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/05_outdoor_left.jpg",
+    "bytes": 259347,
+    "sha256": "cee9b4e491c3a9c98f4b620a6888528d8dbe73cb196ae7f66c52d3d4439053c3"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/06_outdoor_right.jpg",
+    "bytes": 243612,
+    "sha256": "a8d7225fe397b55fd8715ddee04096fb62c6974148b06b7703171d016b221697"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/07_night.jpg",
+    "bytes": 261458,
+    "sha256": "b245c636d47c27ca013fe18af329bd7fb541196739d128ea2c30e651c24318db"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/08_construction_grid.jpg",
+    "bytes": 331580,
+    "sha256": "ea23221e89b795ad6da91fbfd56787224ef04a971fce96bd381a483c239fe23d"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/examples/09_detail_grid.jpg",
+    "bytes": 324340,
+    "sha256": "d5de80d8ab0f1e52d91e1c63128e429609e4b8a882331a47b194ca6744f2170f"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/preview.png",
+    "bytes": 3391505,
+    "sha256": "c2b45c40b6f60bdb670727da1af20d8f557f1c7b6cd6660363c9a11855fd1045"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/assets/reference.png",
+    "bytes": 3391505,
+    "sha256": "c2b45c40b6f60bdb670727da1af20d8f557f1c7b6cd6660363c9a11855fd1045"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/audit-2026-11-03.md",
+    "bytes": 6860,
+    "sha256": "5ee7079833021193a9895363406a92bd0b6e2fa50a685a04d6788dbc8accc08c"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/audit-evidence-v2.4.0.json",
+    "bytes": 2093,
+    "sha256": "bacd538a851b2b69ae34617e77f8d7f62a210cc77d4f8d455445d1dad35266f6"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/audit-evidence-v2.5.0.json",
+    "bytes": 340,
+    "sha256": "b9ce027041699ac8ab1064b9db864cc7c6a2c84747698d1f06e98b1e72e8a7c7"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/audit-v2.5.0.md",
+    "bytes": 7718,
+    "sha256": "ac24cb9358accfe0231f44f6ce692d686774f8e992f7fadc4fc5dce0812a44dc"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/cafe-example-notes.md",
+    "bytes": 1449,
+    "sha256": "61e17295b4e1cd9be90855df07d975b4dcd5326b1fe72cbdb03983aff99f9238"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/capabilities.example.json",
+    "bytes": 567,
+    "sha256": "67f3197922524e6da576fdb74472ba7a9b2cf68de2b528f123eed4b09d290ffd"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/controller-bridge.md",
+    "bytes": 8885,
+    "sha256": "db133c21ca96d25c58c647faa13e45c4f19aed012c4c26f6a19b78d8db213179"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/controller-tests-v2.6.0.json",
+    "bytes": 1091,
+    "sha256": "b50d3df670a7128383c17c6f5d008d106926b5ec4714c87681559caa2dd28675"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/example-index.json",
+    "bytes": 2321,
+    "sha256": "d7481baa0e32048bd05340af310e186bda6936bf1dd3ab0473b9ebe1658cc01b"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/execution-audit-v2.2.0.md",
+    "bytes": 2614,
+    "sha256": "a4045860a900896a5ed15f22654bf111e64a8805e571c2937fd36db88d088c6f"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/execution-contract.md",
+    "bytes": 10491,
+    "sha256": "6bc26156a3f29ffa57c8afca3349b97367b2231dbf93be44c3d252e3c6750c37"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/execution-repair-v2.6.0.md",
+    "bytes": 5695,
+    "sha256": "6c075df057499635329a7fc4cfec129841c34e754bd686ae4e184132fe088331"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/failure-replay-v2.6.0.json",
+    "bytes": 3887,
+    "sha256": "3f64d07a7f5bd57b7896830110e9e342eff20576d4cdabb931e86e4125a87f2d"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/full-contract-v2.4.0.md",
+    "bytes": 29287,
+    "sha256": "cf1f33543febcbe803b355efd0e9406a8f0896f1fb07350eb8b9008347c2c7c7"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/geometry-and-scale.md",
+    "bytes": 8137,
+    "sha256": "22b626df1f5e51d8729ec4761513d4519f98afc8f79e51d21127b0fc51acf756"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/numeric-probe-v2.5.0.json",
+    "bytes": 1048,
+    "sha256": "fb03ec04a381cc2ff22dccc98ea6773ec74b7923b702f4b0ce533d67dedb8f84"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/observation.example.json",
+    "bytes": 810,
+    "sha256": "5114c2b54774810c642d5bf89c655839285550734a163c52bd4aeea89b433c97"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/presentation-control.md",
+    "bytes": 9825,
+    "sha256": "02a6c670290a859d2a1a5d1211b016d099f3030677fb3f93465c6e5c76ba8e06"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/production-control.md",
+    "bytes": 10980,
+    "sha256": "e03178f9405ff4d68cce6d8f02326ef1616aea8239ff2c460c96db15b85253a1"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/quality-check.md",
+    "bytes": 8434,
+    "sha256": "3ab67d84c9bbdffbe614ca7bdcd902a69d87318001241e3c98323507228d2355"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/reliability-control.md",
+    "bytes": 8908,
+    "sha256": "85fc64686dbf76f9624b971a53262a8e4a835276f7bcb9a347b4a0e18c127c6f"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/run-manifest.example.json",
+    "bytes": 17566,
+    "sha256": "a3e27536e447ea65371a118f1c212816b6181c1541e6c31a3a8f5b0ca614329f"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/self-audit-v2.4.0.md",
+    "bytes": 9141,
+    "sha256": "09ad18b23f02a4372fbe937f685087649bfa8c6e302ebd1ba4cc188d3bd7fb63"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/shot-briefs.md",
+    "bytes": 14972,
+    "sha256": "f9060ef7f118063eceefa4f6e10845e4f24245eb3dd062d87f0adf84fbc92d19"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/source-analysis.example.json",
+    "bytes": 2052,
+    "sha256": "2e96352aa6455462a2870d6a99a7d0ae019f4b11c15c20c925c301f17a7d8e3c"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/strict-control.md",
+    "bytes": 7403,
+    "sha256": "40f95c90ae2cc24462da5f450f65b062cb89c2c0f6bd877922a5c0ca29b8ec43"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/test-result-v2.3.0.txt",
+    "bytes": 250,
+    "sha256": "ff3a704fbdbe1afee36227dd2e7f24f72c87eab02975454013eea7d6c4ab86a4"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/test-result-v2.4.0.txt",
+    "bytes": 12963,
+    "sha256": "0f7571e21c32e8a29a55e979aa79e0759c09ff4f50b457df3ea057a458cf6b24"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/test-result-v2.5.0.txt",
+    "bytes": 18323,
+    "sha256": "769e80279dd78f3a2bf015c2742c036a50a61e886920f7ce23541e3a10fcf1e8"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/references/update-audit-v2.3.0.md",
+    "bytes": 4723,
+    "sha256": "32b4c2d31619fe11b68cdb89748dc15ef2452b149a574f1e3f081a5158ae6504"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/audit_evidence.py",
+    "bytes": 8849,
+    "sha256": "69f8df715948d5ac89c5b12f7799e31e7f9fea5a9d01fe15e8c0266345972bde"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/measure_region.py",
+    "bytes": 869,
+    "sha256": "f1622860be667e0b3832d5407ce33d07663b981c3c1d37a3ef9bd4369fe3bf30"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/plan_white_layout.py",
+    "bytes": 6009,
+    "sha256": "bf983c473592a28a65a14ed9bc48b27173ee4ced3df872b3bd36ef0e594495ba"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/prepare_white_canvas.py",
+    "bytes": 10874,
+    "sha256": "3cccf87c358cd60809e9300f78e6f0b4ff2b3ebf7bf01d0b96237feb44bc0326"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/validate_delivery.py",
+    "bytes": 9194,
+    "sha256": "8c336da1421b112a50d597d9073723552b34afb2e1791365506fc105221c2c2f"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/validate_outputs.py",
+    "bytes": 7731,
+    "sha256": "860fc64fa999fa0592d8346e5423aa813ff7a046b930a7e8b13f991c78e5ed11"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/validate_release.py",
+    "bytes": 14215,
+    "sha256": "8d413dc3e098864bba12801f3dfba6759dd0aa7cb7cc94fdb99e4868c4e288c7"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/validate_run.py",
+    "bytes": 10704,
+    "sha256": "412369bb6ff553a84077cafa88b51430d3f965cf6b18378b843618c831f017d0"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/white_pixel_audit.py",
+    "bytes": 1962,
+    "sha256": "1553992fac90b42903236ef6c15ff328bd04d47b440b30d5aaad1d72b8ba4af1"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/scripts/workflow_controller.py",
+    "bytes": 35799,
+    "sha256": "8a57cf8e4afecb92ffb78f4f48f21a91c04b17ee1a779b93aa50a09243cde9d0"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/fixture_bindings.py",
+    "bytes": 2028,
+    "sha256": "849a12cc5cb89988fc11426ac34fdab6bbc51351a10f9fef37764a69499ea254"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_audit_regressions.py",
+    "bytes": 7996,
+    "sha256": "69e2ca6692f15179be60c801b1b4384858f6d09f2fb565e4b39805668f953a25"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_hard_controls.py",
+    "bytes": 8900,
+    "sha256": "79c33ee40e2526e54a3318d3e019b69f1d2b51b84e891b17c8f0adceeec67d3c"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_presentation_controls.py",
+    "bytes": 6738,
+    "sha256": "f9145a819b7174fb433e40274537dfb7288751f37f292e785b8da0269cfbb413"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_production_controls.py",
+    "bytes": 14777,
+    "sha256": "daf316c52003372d3ead84378ca636b2936844d6d4c2e780ac05f0e47516b691"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_validation.py",
+    "bytes": 9007,
+    "sha256": "7ea7f8ac17a9e625af3f9f077a9d4375f23f73f7e9009a17b777580fa62e0164"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/tests/test_workflow_controller.py",
+    "bytes": 14396,
+    "sha256": "9114624d4f0c1261427ccce4cb9c21d05a8a64403a8ecd1134aa52b1b6ed7ce0"
+  },
+  {
+    "path": "candidates/arch9-v2.6.1-rebuilt/一键调用.txt",
+    "bytes": 344,
+    "sha256": "ee2340ed7f38222a8ef3afbaf8352a3da2f95d4e4a7ffbf4c3d2f8dca6f1d275"
+  },
+  {
+    "path": "learning/README.md",
+    "bytes": 143,
+    "sha256": "3856ef1a4ee177cc54a9a39cece4acc595633256b58bec3808e9b804961a5bda"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/CHANGELOG.md",
+    "bytes": 8075,
+    "sha256": "9bb0ce19128248a4f0dfa605176521edc90cfdbc1fc605409f53eb57b61acbc9"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/README_使用说明.md",
+    "bytes": 2036,
+    "sha256": "013c34e0407627d89efb46bdee2416975d58808b4e459b265eb3040c89650df4"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/SKILL.md",
+    "bytes": 11098,
+    "sha256": "408755578311ea45ad222a2f131e7405281efe626c19c5710d02835dbbae1890"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/agents/openai.yaml",
+    "bytes": 695,
+    "sha256": "3b2fd195a0016a74ce149e14cebeefb9a74ad749711c05d999a1c791ec168cc8"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/artifact-template.json",
+    "bytes": 147,
+    "sha256": "668447b646d669e1613306c05362643cbcb359199439934811d06919d8679a0e"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/01_white_front.jpg",
+    "bytes": 192765,
+    "sha256": "bb3cc16c4e6d55b4b0c33bb4cef1660e7ae61d4d3f902ca10bf8653a8a90e5bc"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/02_white_left.jpg",
+    "bytes": 231577,
+    "sha256": "7795379d777525e4dcb063da60049841dfcfcb77e03f4ac373b82565a1a2bcb7"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/03_white_right.jpg",
+    "bytes": 170925,
+    "sha256": "a6ab16980929a0d953ea5ea5103d1c12ac0b789c265d8c2156548d91e32cda82"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/04_outdoor_front.jpg",
+    "bytes": 297798,
+    "sha256": "5f2a0a1847096fccafc2152b5ea9e972c8cb1007ca8085ba737aea2607b43717"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/05_outdoor_left.jpg",
+    "bytes": 259347,
+    "sha256": "cee9b4e491c3a9c98f4b620a6888528d8dbe73cb196ae7f66c52d3d4439053c3"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/06_outdoor_right.jpg",
+    "bytes": 243612,
+    "sha256": "a8d7225fe397b55fd8715ddee04096fb62c6974148b06b7703171d016b221697"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/07_night.jpg",
+    "bytes": 261458,
+    "sha256": "b245c636d47c27ca013fe18af329bd7fb541196739d128ea2c30e651c24318db"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/08_construction_grid.jpg",
+    "bytes": 331580,
+    "sha256": "ea23221e89b795ad6da91fbfd56787224ef04a971fce96bd381a483c239fe23d"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/examples/09_detail_grid.jpg",
+    "bytes": 324340,
+    "sha256": "d5de80d8ab0f1e52d91e1c63128e429609e4b8a882331a47b194ca6744f2170f"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/preview.png",
+    "bytes": 3391505,
+    "sha256": "c2b45c40b6f60bdb670727da1af20d8f557f1c7b6cd6660363c9a11855fd1045"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/assets/reference.png",
+    "bytes": 3391505,
+    "sha256": "c2b45c40b6f60bdb670727da1af20d8f557f1c7b6cd6660363c9a11855fd1045"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/audit-2026-11-03.md",
+    "bytes": 6860,
+    "sha256": "5ee7079833021193a9895363406a92bd0b6e2fa50a685a04d6788dbc8accc08c"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/audit-evidence-v2.4.0.json",
+    "bytes": 2093,
+    "sha256": "bacd538a851b2b69ae34617e77f8d7f62a210cc77d4f8d455445d1dad35266f6"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/audit-evidence-v2.5.0.json",
+    "bytes": 340,
+    "sha256": "b9ce027041699ac8ab1064b9db864cc7c6a2c84747698d1f06e98b1e72e8a7c7"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/audit-v2.5.0.md",
+    "bytes": 7718,
+    "sha256": "ac24cb9358accfe0231f44f6ce692d686774f8e992f7fadc4fc5dce0812a44dc"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/cafe-example-notes.md",
+    "bytes": 1449,
+    "sha256": "61e17295b4e1cd9be90855df07d975b4dcd5326b1fe72cbdb03983aff99f9238"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/capabilities.example.json",
+    "bytes": 567,
+    "sha256": "67f3197922524e6da576fdb74472ba7a9b2cf68de2b528f123eed4b09d290ffd"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/controller-bridge.md",
+    "bytes": 8843,
+    "sha256": "2d64326efae4cb9671d9abfd1d81b43e011d91b2a356b1e9d2cd9a97707bb226"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/controller-tests-v2.6.0.json",
+    "bytes": 1091,
+    "sha256": "b50d3df670a7128383c17c6f5d008d106926b5ec4714c87681559caa2dd28675"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/example-index.json",
+    "bytes": 2321,
+    "sha256": "d7481baa0e32048bd05340af310e186bda6936bf1dd3ab0473b9ebe1658cc01b"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/execution-audit-v2.2.0.md",
+    "bytes": 2614,
+    "sha256": "a4045860a900896a5ed15f22654bf111e64a8805e571c2937fd36db88d088c6f"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/execution-contract.md",
+    "bytes": 10491,
+    "sha256": "6bc26156a3f29ffa57c8afca3349b97367b2231dbf93be44c3d252e3c6750c37"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/execution-repair-v2.6.0.md",
+    "bytes": 5695,
+    "sha256": "6c075df057499635329a7fc4cfec129841c34e754bd686ae4e184132fe088331"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/failure-replay-v2.6.0.json",
+    "bytes": 3887,
+    "sha256": "3f64d07a7f5bd57b7896830110e9e342eff20576d4cdabb931e86e4125a87f2d"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/full-contract-v2.4.0.md",
+    "bytes": 29269,
+    "sha256": "1babe90a207037f8189d777200d7beda5638c7c2639c23daf6ac3feb09de6376"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/geometry-and-scale.md",
+    "bytes": 8137,
+    "sha256": "22b626df1f5e51d8729ec4761513d4519f98afc8f79e51d21127b0fc51acf756"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/numeric-probe-v2.5.0.json",
+    "bytes": 1048,
+    "sha256": "fb03ec04a381cc2ff22dccc98ea6773ec74b7923b702f4b0ce533d67dedb8f84"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/observation.example.json",
+    "bytes": 810,
+    "sha256": "5114c2b54774810c642d5bf89c655839285550734a163c52bd4aeea89b433c97"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/presentation-control.md",
+    "bytes": 9825,
+    "sha256": "02a6c670290a859d2a1a5d1211b016d099f3030677fb3f93465c6e5c76ba8e06"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/production-control.md",
+    "bytes": 10980,
+    "sha256": "e03178f9405ff4d68cce6d8f02326ef1616aea8239ff2c460c96db15b85253a1"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/quality-check.md",
+    "bytes": 8434,
+    "sha256": "3ab67d84c9bbdffbe614ca7bdcd902a69d87318001241e3c98323507228d2355"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/reliability-control.md",
+    "bytes": 8851,
+    "sha256": "6ca2f598776e9272c231e7fa49f05364440d45ae7b05c5fd3a270139d66b0b4d"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/run-manifest.example.json",
+    "bytes": 17566,
+    "sha256": "a3e27536e447ea65371a118f1c212816b6181c1541e6c31a3a8f5b0ca614329f"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/self-audit-v2.4.0.md",
+    "bytes": 9023,
+    "sha256": "1be52112d28aebc791b58b32c0792fedea6e9652b76ecf7386b02bc6c7710a66"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/shot-briefs.md",
+    "bytes": 14940,
+    "sha256": "a05ea9a74bbb75047ee54b06c68b4984ccca7399ce6f78b2f336d668783280dc"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/source-analysis.example.json",
+    "bytes": 2052,
+    "sha256": "2e96352aa6455462a2870d6a99a7d0ae019f4b11c15c20c925c301f17a7d8e3c"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/strict-control.md",
+    "bytes": 7403,
+    "sha256": "40f95c90ae2cc24462da5f450f65b062cb89c2c0f6bd877922a5c0ca29b8ec43"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/test-result-v2.3.0.txt",
+    "bytes": 250,
+    "sha256": "ff3a704fbdbe1afee36227dd2e7f24f72c87eab02975454013eea7d6c4ab86a4"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/test-result-v2.4.0.txt",
+    "bytes": 12963,
+    "sha256": "0f7571e21c32e8a29a55e979aa79e0759c09ff4f50b457df3ea057a458cf6b24"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/test-result-v2.5.0.txt",
+    "bytes": 18323,
+    "sha256": "769e80279dd78f3a2bf015c2742c036a50a61e886920f7ce23541e3a10fcf1e8"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/references/update-audit-v2.3.0.md",
+    "bytes": 4723,
+    "sha256": "32b4c2d31619fe11b68cdb89748dc15ef2452b149a574f1e3f081a5158ae6504"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/audit_evidence.py",
+    "bytes": 8849,
+    "sha256": "69f8df715948d5ac89c5b12f7799e31e7f9fea5a9d01fe15e8c0266345972bde"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/measure_region.py",
+    "bytes": 869,
+    "sha256": "f1622860be667e0b3832d5407ce33d07663b981c3c1d37a3ef9bd4369fe3bf30"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/plan_white_layout.py",
+    "bytes": 6009,
+    "sha256": "bf983c473592a28a65a14ed9bc48b27173ee4ced3df872b3bd36ef0e594495ba"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/prepare_white_canvas.py",
+    "bytes": 10874,
+    "sha256": "3cccf87c358cd60809e9300f78e6f0b4ff2b3ebf7bf01d0b96237feb44bc0326"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/validate_delivery.py",
+    "bytes": 9194,
+    "sha256": "8c336da1421b112a50d597d9073723552b34afb2e1791365506fc105221c2c2f"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/validate_outputs.py",
+    "bytes": 7731,
+    "sha256": "860fc64fa999fa0592d8346e5423aa813ff7a046b930a7e8b13f991c78e5ed11"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/validate_release.py",
+    "bytes": 14215,
+    "sha256": "8d413dc3e098864bba12801f3dfba6759dd0aa7cb7cc94fdb99e4868c4e288c7"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/validate_run.py",
+    "bytes": 10704,
+    "sha256": "412369bb6ff553a84077cafa88b51430d3f965cf6b18378b843618c831f017d0"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/white_pixel_audit.py",
+    "bytes": 1962,
+    "sha256": "1553992fac90b42903236ef6c15ff328bd04d47b440b30d5aaad1d72b8ba4af1"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/scripts/workflow_controller.py",
+    "bytes": 35884,
+    "sha256": "b1d4368a304cdcbd5ea62a7cd32e9c4cfac7cdbe843ce3816db39666297b6ed4"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/fixture_bindings.py",
+    "bytes": 2028,
+    "sha256": "849a12cc5cb89988fc11426ac34fdab6bbc51351a10f9fef37764a69499ea254"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_audit_regressions.py",
+    "bytes": 7996,
+    "sha256": "69e2ca6692f15179be60c801b1b4384858f6d09f2fb565e4b39805668f953a25"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_hard_controls.py",
+    "bytes": 8900,
+    "sha256": "79c33ee40e2526e54a3318d3e019b69f1d2b51b84e891b17c8f0adceeec67d3c"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_presentation_controls.py",
+    "bytes": 6738,
+    "sha256": "f9145a819b7174fb433e40274537dfb7288751f37f292e785b8da0269cfbb413"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_production_controls.py",
+    "bytes": 14777,
+    "sha256": "daf316c52003372d3ead84378ca636b2936844d6d4c2e780ac05f0e47516b691"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_validation.py",
+    "bytes": 9007,
+    "sha256": "7ea7f8ac17a9e625af3f9f077a9d4375f23f73f7e9009a17b777580fa62e0164"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/tests/test_workflow_controller.py",
+    "bytes": 13300,
+    "sha256": "c4eeac11a7f1a5a7f8c4a20693b8850a3d00c82384c4f9987212039071acfba0"
+  },
+  {
+    "path": "originals/arch9-v2.6.0/一键调用.txt",
+    "bytes": 344,
+    "sha256": "ee2340ed7f38222a8ef3afbaf8352a3da2f95d4e4a7ffbf4c3d2f8dca6f1d275"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/SKILL.md",
+    "bytes": 15235,
+    "sha256": "9f5dc93f671b3ac6eeefd84e475d7a7ac9ca4713e0efd0588efd5b26063b6f9c"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/approvals.ndjson",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/assets.json",
+    "bytes": 1254,
+    "sha256": "4956a37b690f44e55b24f5cebc94549f22d0c7aec70ee231162b64b09878ca2e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/brief.md",
+    "bytes": 186,
+    "sha256": "551d118b7af4b71cddcdd6c0d25b3bb3335d683c77fe33b7dd13f98ae001f534"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/iterations.ndjson",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/project.json",
+    "bytes": 747,
+    "sha256": "20e8fc7deaecec64094e54dbca5bb778e0120707e751f7f70f9e27bf21e02b0c"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/scenes.json",
+    "bytes": 967,
+    "sha256": "4e1e0c81a5260a9d87659ef5fcaaef773b903d487089707f67f61786ce176e10"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/examples/demo-night-train/shots.json",
+    "bytes": 1984,
+    "sha256": "16052b04e4f1d0169db39207f331b7bffafc23f2016931cdff29dcc303f8c743"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/asset-image.md",
+    "bytes": 5973,
+    "sha256": "5852dd0de037800be4ecd41ab7329cf3446578b1fbc416385bd1a2ffbb4a5fd4"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/creative-methods.md",
+    "bytes": 6436,
+    "sha256": "817e3d3c996c480b7d39d20f96868d516d622203df38f1df54979a61d5998091"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/direction.md",
+    "bytes": 5286,
+    "sha256": "f7755bee6b4e96ddd0df5161953a078b4218aa75881a34dc59f0768bf44330e5"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/libtv-contract.md",
+    "bytes": 7846,
+    "sha256": "5281cec76b913f1dd7d08fcf308efdcaa42003eea33e89b4b5bf78ca21dc7789"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/method-sources.json",
+    "bytes": 2393,
+    "sha256": "827b4f8ae88c88d5fa7ebf9334de073dd0f35538ed4d0805c6123c0d9dfc6f5e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/methodology.md",
+    "bytes": 2057,
+    "sha256": "d65fd7d36c786d6e190537fd34bfedf4bc675e17c394127f12ab5857bfe4abeb"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/reference-media.md",
+    "bytes": 2726,
+    "sha256": "16a57a2a598c1c5618a2cf85d94a1a60d062a3dfc9062a6a26565b0af85971c1"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/submission-contract.md",
+    "bytes": 2772,
+    "sha256": "41391b813d1102abe2d96745a7a99d7bb13116eb72455a775a2ff6c72210c93f"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/submission-sources.json",
+    "bytes": 944,
+    "sha256": "b3db7dc21f86c7e7aa0ac2b3fa33d9139c2f010ad0fcc882d847a67ad64c0b46"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/submission.md",
+    "bytes": 4843,
+    "sha256": "c7cec2b97349d4fd9b62b15c62e7cbdde669d45ffd2515ecab97b0160438f64d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/references/voice-profiles.md",
+    "bytes": 2449,
+    "sha256": "72a7f122fb7022faed14935602f7157f5d7ca2839fe29d281e2eaaa4ea049287"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/asset-image.mjs",
+    "bytes": 4674,
+    "sha256": "65c82a71c17649ded285ceddc3ad5cf5a95c155e67804589d1cf7d4d8061d97d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/c2l.mjs",
+    "bytes": 20771,
+    "sha256": "ef04dc875dc575a1cdca2c16c4e3860e2aba3fbd7603456d070d6d8de8b6bd5e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/approvals.mjs",
+    "bytes": 5487,
+    "sha256": "06e79ac00ca00a56fa9455b4fc0158204f4075681882fb0b60e6217de5171c10"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/asset-executor.mjs",
+    "bytes": 13231,
+    "sha256": "b86c8d30e3695c05c4e3737816347304d8eb7926d832a20baebfc71e81ddeb6c"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/asset-plan.mjs",
+    "bytes": 11222,
+    "sha256": "c7973d817e5517bd97db8a0c66f9f9be5e4e3b2c92c974bf33598b70ebf320ba"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/canvas-layout.mjs",
+    "bytes": 2743,
+    "sha256": "ccdb6c5507e3701df94face5951f9facd0d6cd3392bc2fa49bcde42f7323e072"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/canvas-text.mjs",
+    "bytes": 5338,
+    "sha256": "bedf33b5ea8aeee632d86af47935433a9c0a3027e1c2b5cae2bb01c3988ae968"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/compile.mjs",
+    "bytes": 6770,
+    "sha256": "a1e40d4c5a74ff8bac2a4ef5d2f4a15ee55b8bf0adadca6bc2ce21884e8aaba6"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/direction.mjs",
+    "bytes": 15777,
+    "sha256": "778318e62006617068bfb2cef8c3c85a54df77b77485f080c8fd99967879990e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/higgsfield-adapter.mjs",
+    "bytes": 5226,
+    "sha256": "41bbd41f8e5c0e3a15b18f0dec975c076f484f7a5bd466cbf18765655f88e364"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/io.mjs",
+    "bytes": 3224,
+    "sha256": "046d7f2d660cd94598b41f95c2bc9a7cb8b4c4ed33abcda75881461245c3d0e1"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/libtv-runner.mjs",
+    "bytes": 6437,
+    "sha256": "f7cb4c3bbb39fb0a2e85bf6e6a198874e6342967b6456bf14009c01f45e0a218"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/libtv-sync.mjs",
+    "bytes": 17946,
+    "sha256": "99ac77e1eba2c636aa80b11076a6e3cb2ea2b5cfbb271d9b7a0875765ff20dcf"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/reference-media.mjs",
+    "bytes": 16361,
+    "sha256": "3d7833a65e0de6a6ad88090157eb021e3ccae96b4ac5dbd102a62f1b32015d4d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/review.mjs",
+    "bytes": 17920,
+    "sha256": "2ba6140620adf136473442e5511a5b550cb2e16fd78e057f7c5da3efa1b8188d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/revisions.mjs",
+    "bytes": 1816,
+    "sha256": "e7d3aa49ca95b11dd2cddaeef354a4bb36347d9c463c2f94ed1775e180ba2daf"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/submission-contract.mjs",
+    "bytes": 15484,
+    "sha256": "4ebd516d443eac6e70b90e921e721c61f9c2f11b06bd1b7742604d2627bca241"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/submission-review.mjs",
+    "bytes": 7448,
+    "sha256": "a9ccfa6e6fe355a30c11cac74eb1a65fa6fd51fa1f7fe3bcd6ee664b3b8e65a1"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/submission.mjs",
+    "bytes": 11931,
+    "sha256": "2616f469fc542090df5c484ba1f17e37e41567bb3b8b8988aee7f1fb9708b12d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/validate.mjs",
+    "bytes": 16788,
+    "sha256": "d6cb16a7802d192dc8c74bdb85db9d62bb9ee04731784313209badea42153a9f"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/codex-libtv-cinematic/scripts/lib/voice-profiles.mjs",
+    "bytes": 9036,
+    "sha256": "fa51cfc453c0a92d3d1d23b019de229f0cefa1a0193d7af1a873ab195765e3c7"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/SKILL.md",
+    "bytes": 4767,
+    "sha256": "12ea7fa0c4ac0b4724664ea7e2d0a709ef44f4d58127a72d6c01802679147261"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/account.md",
+    "bytes": 3368,
+    "sha256": "fb7d64b43898e426c0e08574c5cb4f770e6988973bab0ed653a68c8353087b96"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/group.md",
+    "bytes": 9734,
+    "sha256": "05bf566fada376181f199b9c33b9dd8e11106ca7a3c1ee0c072eb8c7f5f03414"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/image.md",
+    "bytes": 7521,
+    "sha256": "fcace2c2286539f8953bb9e971399c1217abe605ab4a4892e28995f06ba18f3f"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/login.md",
+    "bytes": 4405,
+    "sha256": "96b880c3a84ca10abbc66a1dfbcb7c4bf54cfc945e7b121211eb74ba6260e959"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/logout.md",
+    "bytes": 754,
+    "sha256": "c658fa7173245afe6aa95ce4bf04fe8cf40091d35a5b1bc5428917919347c48e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/model.md",
+    "bytes": 5080,
+    "sha256": "c0454793569d35ec99b5e8eb0d52f81e476ff85e618ff2ed2a11ea5a7a432bca"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/node.md",
+    "bytes": 17392,
+    "sha256": "39c3ccf70cf60db24cf57d8d0b975522b74eae190aa450c77878debba248c883"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/project.md",
+    "bytes": 9454,
+    "sha256": "d5f2bbe41922465b3fc92601785a0e432b9f39d2b13b2e8f5f089d55fe2a141e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/script.md",
+    "bytes": 7470,
+    "sha256": "013cb4832845e8ebae2fc1a36123d3ec23ef2e23c959a2fb33546b48d754d879"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/upload.md",
+    "bytes": 4167,
+    "sha256": "9b2deea445824544749d1cf13901440c081eb90784de98d6b0d7314c16000c58"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/commands/workspace.md",
+    "bytes": 8285,
+    "sha256": "738dc80c0547044b177e2ee68869340847e34e11fe27771b6f2425ff1dede4c5"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/README.md",
+    "bytes": 3962,
+    "sha256": "112e7baeccbf04d68566fff452e4235b2bdb6dcc776bbecac119aaaaae390bbb"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/audio.md",
+    "bytes": 770,
+    "sha256": "ebc7c6192cbd4e55b0a8fe6f470b77a3591923646c39cb407de40482dd2f592e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/image.md",
+    "bytes": 867,
+    "sha256": "86c399a1181df713ec5fc281ab497776ef92f6995250c8b71bb6183484baf107"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/script.md",
+    "bytes": 1216,
+    "sha256": "6ad8fc3d9c61dae9a25586e628f0376c38463e15d5fa7ad12a85e186b7b3ed07"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/storyboard.md",
+    "bytes": 919,
+    "sha256": "5b0040eeead808d514d734902f288e8df74cb67bfe9f866ce7dd8e8c8d2fe1a4"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/text.md",
+    "bytes": 730,
+    "sha256": "3b6dc65f6dcbea68263740933298c710caca7d2dc11eb3b16b02a8e20b06d94a"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/video-clip.md",
+    "bytes": 1193,
+    "sha256": "5911f71e3dc237f1a9c3a0cd6014b263f36d56bf1625bcaa78810a6652b5d1db"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/node-types/video.md",
+    "bytes": 1312,
+    "sha256": "54559bff6721879ed6d21d494931b7ad115a78a0438b04cb74c9b77d2174d44f"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/pipes/README.md",
+    "bytes": 3284,
+    "sha256": "0c54e4a7435afab25108aedc2200f051c8366ec2f44bfd0923ee6ae16a8f19b4"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/pipes/error-handling.md",
+    "bytes": 5076,
+    "sha256": "f63d2b79fda5245b36e24ac6e119517d82edc4f284315ad3a184e7801c29d529"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/pipes/group-and-node.md",
+    "bytes": 4384,
+    "sha256": "199cf1b76e955b951fbb473f6784ad0429d27d19c9ecbbf526daf12ad0cb275c"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/pipes/nested-dag.md",
+    "bytes": 7303,
+    "sha256": "42192d5a43df630e2cd8a24d392768301f50208d159c2e4478eb7f2e04bea7a9"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/all-in-one.md",
+    "bytes": 885,
+    "sha256": "0e6274343bac8ef854be22326524cf8146476a514304ec0d757c788e60dfd446"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/common-errors.md",
+    "bytes": 1785,
+    "sha256": "1f3c67cb6184957c9039009352db2a650e3d86314fabcc1e122820ad23b6b5f5"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/connect-only.md",
+    "bytes": 1186,
+    "sha256": "f7e097f04e84a130682d555d6384293937c9aca5bba1cff4d69231d9076b9831"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/create-and-run.md",
+    "bytes": 1061,
+    "sha256": "8d0bff0c0e29a0b03bb1d3ea3e939f6eb0b36ac6169e0466fea9d122df00ecfc"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/group-batch-run.md",
+    "bytes": 1250,
+    "sha256": "26d519352ecd149a7168d8d619474f62cab087647bd08c6e87549fcd29a86f1e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/update-params.md",
+    "bytes": 1324,
+    "sha256": "c67be7f609d4cb1caa96dc9f0c5c34f57c6aa12c3471c64fcd7c7899230323c0"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/examples/workflow/workspace-setup.md",
+    "bytes": 1922,
+    "sha256": "d2ff84c46d4285e077e842023db2c1ce5a60559ae47e5ecf654abe2b3191762e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/model-schema/schema.md",
+    "bytes": 15770,
+    "sha256": "86b318cbd0bffc82cfa9860aafe0acf96810bb56c2ee181172299b1ce28551a1"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/README.md",
+    "bytes": 9990,
+    "sha256": "f97dac812c94982ad6345129f397325f5785d2e53c2848d340a78bdb09990738"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/audio.md",
+    "bytes": 5156,
+    "sha256": "50e3116eda0f77d3c4d5dc17f699729d17420e60b9844a2827a768cc8ca698b9"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/image.md",
+    "bytes": 5412,
+    "sha256": "b28fa121578c62a458bb23baecab5c4fb4ff834a0ac115d8ebfb2790b2076b4e"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/script.md",
+    "bytes": 8908,
+    "sha256": "b099b4824e44f6bfb5b4272ded6678b8f37f1f77b0ee269b453b296821948282"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/storyboard.md",
+    "bytes": 2185,
+    "sha256": "9203ecd082949abbad4e2fc955652c9c713ac2b584c2ac9c6f72361c4c5d514c"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/text.md",
+    "bytes": 4202,
+    "sha256": "8657e43075a1cc58f893f028f0b00241f42db6323259bba0d24f72b90cb9bd47"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/video-clip.md",
+    "bytes": 6442,
+    "sha256": "01cae01f107b51148b6e3cb69be04ec4c441620aba50bab79d9b4d60672dbab0"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/node-types/video.md",
+    "bytes": 5940,
+    "sha256": "76ee840092d08844de6451bb2bc0f6b05ad400f7143b96604e44e424aeff856d"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/scripts/install-libtv-cli.bat",
+    "bytes": 1635,
+    "sha256": "414eb3639a76d67d0cb2bb4ff61994f950fb2ae754f9c400a903c23d7948bef2"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/scripts/install-libtv-cli.ps1",
+    "bytes": 13510,
+    "sha256": "6a166630e19879fd212843ae983a0a09e14920645523e13664b0020cf4155a13"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/scripts/install-libtv-cli.sh",
+    "bytes": 19820,
+    "sha256": "261ced9482994676521ba172fab50bb5bf4bc76f3121a31465f810b42c9c33ea"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/libtv-cli/scripts/install.md",
+    "bytes": 8093,
+    "sha256": "614713f13d0d66c3edad88610e37bdaaf13e14cfcc7e7eb0b41cfc1b95c488df"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/seedance-2-5-prompt-writer/SKILL.md",
+    "bytes": 7128,
+    "sha256": "8bcd9522382a693daa2b029e821a53002a70f720536f4ea0c80ef17ffb4a9efd"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/seedance-2-5-prompt-writer/agents/openai.yaml",
+    "bytes": 335,
+    "sha256": "ac837c290c05508bc89d75dd09ffda7ab20990685f108d5e39c8b96aa300210b"
+  },
+  {
+    "path": "originals/laoli-skills-20260930/seedance-2-5-prompt-writer/references/official-guide.md",
+    "bytes": 28870,
+    "sha256": "e37805f0ec57a5a1b7a48ebe50451e91ba1e02a9ad47e77b0436de0c0f64e2f8"
+  },
+  {
+    "path": "preferences/website-design-first.md",
+    "bytes": 422,
+    "sha256": "2a6b76ca30366b0f129c15f08018d45373db1ac9cfd6d4ea92ec1a755bed1da5"
+  },
+  {
+    "path": "projects/README.md",
+    "bytes": 146,
+    "sha256": "9a41cbcb710db0b418afe19b8356fa09c8708a27993dedefd3d7a057bc2485ca"
+  },
+  {
+    "path": "reports/candidate-tests.txt",
+    "bytes": 677,
+    "sha256": "8d715061b2a0d7937723793288b2804fa3c4317526593dbe6a1919efaf75978b"
+  },
+  {
+    "path": "reports/verification.md",
+    "bytes": 582,
+    "sha256": "d7be0a8f1d16cbf8bc93b28fc95645d5b0a92febeb50f460f8a03875bd1ea15c"
+  },
+  {
+    "path": "source-packages/laoli-bot-skills-20260930.zip",
+    "bytes": 284030,
+    "sha256": "a9c24aee0e2376366ddd0f3d3fe5b1d6dcbbac8577d4d079153999af57304c5b"
+  },
+  {
+    "path": "source-packages/pengyouquan9-skill-v2.6.0.zip",
+    "bytes": 9270767,
+    "sha256": "ce081b187924ad8dc257e5f260ee298a273c18da7ffbc5a2ab391d1e9edd5b65"
+  }
+]

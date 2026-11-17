@@ -1,0 +1,45 @@
+{
+  "method": "Six module-isolated unittest runs; synthetic images and declared observations, not model accuracy.",
+  "results": [
+    {
+      "module": "test_validation.py",
+      "count": 30,
+      "passed": true,
+      "seconds": 2.54
+    },
+    {
+      "module": "test_presentation_controls.py",
+      "count": 23,
+      "passed": true,
+      "seconds": 2.68
+    },
+    {
+      "module": "test_hard_controls.py",
+      "count": 21,
+      "passed": true,
+      "seconds": 2.84
+    },
+    {
+      "module": "test_audit_regressions.py",
+      "count": 37,
+      "passed": true,
+      "seconds": 4.9
+    },
+    {
+      "module": "test_workflow_controller.py",
+      "count": 42,
+      "passed": true,
+      "seconds": 28.06
+    },
+    {
+      "module": "test_production_controls.py",
+      "count": 41,
+      "passed": true,
+      "seconds": 31.18
+    }
+  ],
+  "total_module_tests": 194,
+  "new_controller_tests": 42,
+  "new_image_model_calls": 0,
+  "limitations": "Combined one-process run hit timeout before completion; final reported results are the successful module-isolated reruns."
+}

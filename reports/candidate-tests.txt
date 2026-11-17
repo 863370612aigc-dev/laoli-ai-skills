@@ -1,0 +1,8 @@
+.................................................../workspace/scratch/1d449d1addf7/skill_archive_ready/candidates/arch9-v2.6.1-rebuilt/tests/test_hard_controls.py:25: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpj7f47de0/out.png'>
+  self.assertEqual(Image.open(self.out).size,(800,450));self.assertEqual(verify_receipt(r,self.out),[])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..................................................................................................................................................
+----------------------------------------------------------------------
+Ran 197 tests in 61.672s
+
+OK
