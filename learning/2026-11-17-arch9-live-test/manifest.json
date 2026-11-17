@@ -1,0 +1,142 @@
+{
+  "tested_commit": "cd713a8ed07ac2bfecb19a27ec2c619bfc1adf2e",
+  "candidate": "candidates/arch9-v2.6.1-rebuilt",
+  "origin": "User-authorized assistant-generated fictional coffee kiosk test; not customer material or actual construction evidence",
+  "images": [
+    {
+      "role": "source",
+      "file_sha256": "293272396a4cca2cb2c7b0a137c54201c1bd2eed6fde9e1f9d96cc70b096c3dd",
+      "size": [
+        1672,
+        941
+      ],
+      "library_file_id": "libfile_fde3_f-588b53d8dcc8819184d86b8c5b5b1d26_612b2f5202d08191a0563d2ca0854065"
+    },
+    {
+      "role": "accepted-white-left",
+      "file_sha256": "584abf49bce3b41dc71247ed8137699d7a756e03a32efb31b16644d20f57b372",
+      "size": [
+        1600,
+        900
+      ],
+      "library_file_id": "libfile_fde3_f-d4cb204b26c08191bcd630c34f8087f1_612b2f5202d08191a0563d2ca0854065"
+    },
+    {
+      "role": "rejected-front-attempt-1",
+      "file_sha256": "b9794d11449247cb17e6de744598dc5f038806a7bd6e79127df5c9a996a2f983",
+      "size": [
+        1672,
+        941
+      ],
+      "library_file_id": "libfile_fde3_f-439ae95339a48191bfd653a1eb1d4f2f_612b2f5202d08191a0563d2ca0854065"
+    },
+    {
+      "role": "rejected-front-attempt-2",
+      "file_sha256": "2dd13c71990bdb305ae74f82fad3c089b4b1b47af00aeaec4915bf7fcc02b5d5",
+      "size": [
+        1672,
+        941
+      ],
+      "library_file_id": "libfile_fde3_f-9e6c1f83c3148191ae0c562362c1cfb5_612b2f5202d08191a0563d2ca0854065"
+    }
+  ],
+  "accepted_final_count": 1,
+  "rejected_attempt_count": 2,
+  "generation_calls_including_source": 4,
+  "stopped": true,
+  "stop_reason": "01 blocked after two rejected attempts; reviewer voluntarily stopped incomplete run",
+  "controller_halt": null,
+  "release": null,
+  "formal_rules_changed": false,
+  "job_states": {
+    "01_white_front": {
+      "status": "blocked",
+      "attempts": 2
+    },
+    "02_white_left": {
+      "status": "accepted",
+      "attempts": 1
+    },
+    "03_white_right": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "04_outdoor_front": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "05_outdoor_left": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "06_outdoor_right": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "07_night": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "08a": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "08b": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "08c": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "08d": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09a": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09b": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09c": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09d": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09e": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09f": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09g": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09h": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09i": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "08_construction_grid": {
+      "status": "pending",
+      "attempts": 0
+    },
+    "09_detail_grid": {
+      "status": "pending",
+      "attempts": 0
+    }
+  },
+  "media_storage": "Images retained in owner Library; repository record contains identities and hashes, not a public image URL."
+}
